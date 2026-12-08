@@ -1,0 +1,33 @@
+.squiggle {
+  position: fixed;
+  top: var(--sq-top);
+  bottom: var(--sq-bottom);
+  right: var(--sq-right-mobile);
+  z-index: 50;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.line {
+  fill: none;
+  stroke: var(--ink);
+  stroke-linecap: round;
+  stroke-dasharray: 1 1;
+  stroke-dashoffset: 0;
+}
+
+@media (min-width: 900px) {
+  .squiggle {
+    right: var(--sq-right-desktop);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .squiggle {
+    display: none;
+  }
+}
+
+html[data-menu-open="true"] .squiggle {
+  display: none;
+}

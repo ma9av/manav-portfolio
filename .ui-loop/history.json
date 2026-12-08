@@ -1,0 +1,121 @@
+[
+  {
+    "iter": 1,
+    "final": 6.8,
+    "decision": "CONTINUE",
+    "blockers": 0,
+    "dims": {
+      "hierarchy_composition": 7.2,
+      "typography": 7.0,
+      "color": 8.0,
+      "spacing_rhythm": 7.5,
+      "distinctiveness": 5.5,
+      "ux_clarity": 5.5,
+      "reference_fidelity": null,
+      "interaction_motion": 6.0,
+      "a11y_responsive": 7.0
+    }
+  },
+  {
+    "iter": 2,
+    "final": 6.8,
+    "decision": "CONTINUE",
+    "blockers": 0,
+    "dims": {
+      "hierarchy_composition": 7.0,
+      "typography": 6.5,
+      "color": 7.0,
+      "spacing_rhythm": 7.5,
+      "distinctiveness": 5.5,
+      "ux_clarity": 7.0,
+      "reference_fidelity": null,
+      "interaction_motion": 7.5,
+      "a11y_responsive": null
+    }
+  },
+  {
+    "iter": 3,
+    "final": 7.4,
+    "decision": "CONTINUE",
+    "blockers": 0,
+    "dims": {
+      "hierarchy_composition": 7.5,
+      "typography": null,
+      "color": 8.0,
+      "spacing_rhythm": 7.0,
+      "distinctiveness": 6.5,
+      "ux_clarity": 7.5,
+      "reference_fidelity": null,
+      "interaction_motion": 7.8,
+      "a11y_responsive": 8.0
+    }
+  },
+  {
+    "iter": 4,
+    "final": 7.9,
+    "decision": "CONTINUE",
+    "blockers": 0,
+    "dims": {
+      "hierarchy_composition": 8.1,
+      "typography": null,
+      "color": 8.2,
+      "spacing_rhythm": null,
+      "distinctiveness": 7.2,
+      "ux_clarity": 8.0,
+      "reference_fidelity": null,
+      "interaction_motion": 8.4,
+      "a11y_responsive": 8.0
+    }
+  },
+  {
+    "iter": 5,
+    "final": 7.7,
+    "decision": "STOP_MAX_ITER",
+    "blockers": 0,
+    "dims": {
+      "hierarchy_composition": 7.5,
+      "typography": null,
+      "color": 8.0,
+      "spacing_rhythm": null,
+      "distinctiveness": 7.4,
+      "ux_clarity": 8.0,
+      "reference_fidelity": null,
+      "interaction_motion": 7.7,
+      "a11y_responsive": 7.5
+    }
+  },
+  {
+    "iter": 6,
+    "final": 7.6,
+    "decision": "STOP_PLATEAU",
+    "blockers": 0,
+    "dims": {
+      "hierarchy_composition": 7.5,
+      "typography": null,
+      "color": null,
+      "spacing_rhythm": null,
+      "distinctiveness": 7.7,
+      "ux_clarity": 7.5,
+      "reference_fidelity": null,
+      "interaction_motion": 7.9,
+      "a11y_responsive": 7.5
+    }
+  },
+  {
+    "iter": 7,
+    "final": 8.0,
+    "decision": "PASS",
+    "blockers": 0,
+    "dims": {
+      "hierarchy_composition": 8.0,
+      "typography": null,
+      "color": null,
+      "spacing_rhythm": null,
+      "distinctiveness": null,
+      "ux_clarity": 8.0,
+      "reference_fidelity": null,
+      "interaction_motion": 8.2,
+      "a11y_responsive": 8.0
+    }
+  }
+]

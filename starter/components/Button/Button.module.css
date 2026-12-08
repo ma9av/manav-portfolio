@@ -1,0 +1,43 @@
+/* Use on <a> or <button>. Pair with .ink or .orange.
+   Hover lifts it with a hard shadow; pressing flattens it. */
+.btn {
+  --s: var(--ink);
+  display: inline-block;
+  appearance: none;
+  border: 0;
+  cursor: pointer;
+  padding: 18px 32px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 0 0 var(--s);
+  transition:
+    transform var(--dur-fast) var(--ease-snappy),
+    box-shadow var(--dur-fast) var(--ease-snappy);
+}
+
+.ink {
+  --s: var(--orange);
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.orange {
+  --s: var(--ink);
+  background: var(--orange);
+  color: var(--ink);
+}
+
+@media (hover: hover) {
+  .btn:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 5px 5px 0 var(--s);
+  }
+}
+
+.btn:active {
+  transform: none;
+  box-shadow: 0 0 0 var(--s);
+}

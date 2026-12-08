@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Portfolio layout</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&amp;family=Space+Mono&amp;display=swap">
+<style>
+body{margin:0}
+.mono{font-family:'Space Mono',monospace;font-size:13px;color:#111;letter-spacing:.02em}
+.serif{font-family:'Fraunces',serif;color:#111;margin:0;font-weight:600}
+.sec{border-top:1px solid #111;padding:64px;display:grid;grid-template-columns:320px 1fr;gap:48px}
+.row{display:grid;grid-template-columns:200px 1fr 220px;gap:24px;padding:24px 0;border-bottom:1px solid #111;align-items:baseline}
+.flip{grid-template-columns:1fr 320px}.flip>div:first-child{order:2;text-align:right}a{color:#111}
+</style>
+</helmet>
+<div style="background:#ECEAE4;max-width:1440px;margin:0 auto;box-sizing:border-box">
+<div style="display:flex;justify-content:space-between;align-items:center;padding:28px 64px">
+<span class="mono">Manav</span>
+<nav class="mono" style="display:flex;gap:32px;align-items:center"><a href="#about">01 About</a><a href="#exp">02 Experience</a><a href="#proj">03 Projects</a><a href="#stack">04 Stack</a><a href="#contact">05 Contact</a><a href="#contact" style="border:1px solid #111;border-radius:999px;padding:10px 20px;text-decoration:none">Resume</a></nav>
+</div>
+<div style="padding:40px 64px 56px;position:relative;min-height:560px">
+
+<h1 class="serif" style="font-size: 220px; line-height: .9; letter-spacing: -5px">Manav.</h1><p class="serif" style="font-weight:400;font-size:28px;max-width:560px;margin-top:32px;line-height:1.3" data-locked="true">Full-stack developer in Gujarat, India. I build platforms, from database to button.</p>
+<svg aria-hidden="true" viewBox="0 0 320 280" style="position: absolute; right: 32px; bottom: 161px; width: 520px; height: 455px"><g transform="translate(6 6)" fill="#111111" stroke="#111111" stroke-width="2.5" stroke-linejoin="round"><circle cx="120" cy="118" r="84"></circle><path d="M170 140 q40 -30 76 -4 q30 30 4 66 q-36 34 -74 8 q-24 -30 -6 -70Z"></path><polygon points="40,252 84,178 128,252"></polygon><circle cx="252" cy="68" r="34"></circle></g><circle cx="120" cy="118" r="84" fill="#D9D5C9" stroke="#111111" stroke-width="2.5"></circle><path d="M170 140 q40 -30 76 -4 q30 30 4 66 q-36 34 -74 8 q-24 -30 -6 -70Z" fill="#FF5A1F" stroke="#111111" stroke-width="2.5" stroke-linejoin="round"></path><polygon points="40,252 84,178 128,252" fill="#FF8A5C" stroke="#111111" stroke-width="2.5" stroke-linejoin="round"></polygon><circle cx="252" cy="68" r="34" fill="#111111"></circle><g fill="#ECEAE4"><circle cx="238" cy="54" r="3.5"></circle><circle cx="252" cy="54" r="3.5"></circle><circle cx="266" cy="54" r="3.5"></circle><circle cx="238" cy="68" r="3.5"></circle><circle cx="252" cy="68" r="3.5"></circle><circle cx="266" cy="68" r="3.5"></circle><circle cx="238" cy="82" r="3.5"></circle><circle cx="252" cy="82" r="3.5"></circle><circle cx="266" cy="82" r="3.5"></circle></g><circle cx="165" cy="118" r="38" fill="#8C897F"></circle><path d="M95 280 Q95 190 165 172 Q235 190 235 280 Z" fill="#8C897F"></path><text x="165" y="236" font-size="11" text-anchor="middle" fill="#111111" style="font-family:'Space Mono',monospace">your photo</text></svg>
+<span class="mono" style="position:absolute;left:64px;bottom:24px">Scroll</span>
+</div>
+<div style="border-top:1px solid #111;border-bottom:1px solid #111;padding:18px 64px;overflow:hidden;white-space:nowrap" class="mono">Django / Next.js / Go / PostgreSQL / Docker / AWS / Django / Next.js / Go / PostgreSQL / Docker / AWS /</div>
+
+<div class="sec" id="about"><div><span class="mono">01</span><h2 class="serif" style="font-size:72px">About</h2></div>
+<div><p class="serif" style="font-weight:400;font-size:32px;line-height:1.35;margin-bottom:40px">[YOUR BIO, 2 TO 3 SENTENCES]</p>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px"><div class="mono" style="border:1px solid #111;border-radius:12px;padding:20px">Backend systems</div><div class="mono" style="border:1px solid #111;border-radius:12px;padding:20px">Frontend apps</div><div class="mono" style="border:1px solid #111;border-radius:12px;padding:20px">APIs</div><div class="mono" style="border:1px solid #111;border-radius:12px;padding:20px">Cloud and deploy</div></div></div></div>
+
+<div class="sec flip" id="exp"><div><span class="mono">02</span><h2 class="serif" style="font-size:72px">Experience</h2></div>
+<div><div class="row"><span class="mono">[START] to Present</span><span class="serif" style="font-size:32px">Full-stack developer</span><span class="mono">Algoriya Tech</span></div>
+<div class="row"><span class="mono">[DATES]</span><span class="serif" style="font-size:32px">[PREVIOUS ROLE]</span><span class="mono">[COMPANY]</span></div>
+<div class="row"><span class="mono">[DATES]</span><span class="serif" style="font-size:32px">[PREVIOUS ROLE]</span><span class="mono">[COMPANY]</span></div></div></div>
+
+<div class="sec" id="proj"><div><span class="mono">03</span><h2 class="serif" style="font-size:72px">Projects</h2></div>
+<div><div class="row" style="background:#ECEAE4"><span class="mono">01</span><span class="serif" style="font-size:32px">Localbima</span><span class="mono">Insurance broking</span></div>
+<div style="height:220px;border:1px dashed #111;border-radius:12px;margin:16px 0 8px;display:flex;align-items:center;justify-content:center" class="mono">Hover preview appears here</div>
+<div class="row"><span class="mono">02</span><span class="serif" style="font-size:32px">[PROJECT NAME]</span><span class="mono">[ONE-LINE TAG]</span></div>
+<div class="row"><span class="mono">03</span><span class="serif" style="font-size:32px">[PROJECT NAME]</span><span class="mono">[ONE-LINE TAG]</span></div></div></div>
+
+<div class="sec flip" id="stack"><div><span class="mono">04</span><h2 class="serif" style="font-size:72px">Stack</h2></div>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:32px">
+<div><p class="mono" style="border-bottom:1px solid #111;padding-bottom:12px">Backend</p><p class="serif" style="font-weight:400;font-size:26px;line-height:1.6">Django, DRF<br>Go<br>Celery, Redis<br>PostgreSQL</p></div>
+<div><p class="mono" style="border-bottom:1px solid #111;padding-bottom:12px">Frontend</p><p class="serif" style="font-weight:400;font-size:26px;line-height:1.6">React<br>Next.js<br>[ADD MORE]</p></div>
+<div><p class="mono" style="border-bottom:1px solid #111;padding-bottom:12px">Infra</p><p class="serif" style="font-weight:400;font-size:26px;line-height:1.6">Docker<br>AWS<br>[ADD MORE]</p></div></div></div>
+
+<div class="sec" id="contact" style="grid-template-columns:1fr;padding-bottom:40px"><span class="mono">05</span>
+<h2 class="serif" style="font-size:220px;line-height:.9;letter-spacing:-4px">Say hello.</h2>
+<div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-top:24px"><a class="mono" href="mailto:" style="background:#FF5A1F;color:#111;text-decoration:none;padding:20px 32px;border-radius:999px">[YOUR EMAIL]</a><a class="mono" href="#" style="background:#111;color:#ECEAE4;text-decoration:none;padding:20px 32px;border-radius:999px">Download resume</a><a class="mono" href="#">GitHub</a><a class="mono" href="#">LinkedIn</a></div>
+<div class="mono" style="display:flex;justify-content:space-between;margin-top:96px;border-top:1px solid #111;padding-top:20px"><span>Manav, 2026</span><span>Back to top</span></div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3700}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

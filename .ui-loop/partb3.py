@@ -1,0 +1,22 @@
+from playwright.sync_api import sync_playwright
+
+with sync_playwright() as p:
+    b = p.chromium.launch()
+    ctx = b.new_context(viewport={"width": 390, "height": 844}, has_touch=True, is_mobile=True)
+    page = ctx.new_page()
+    page.goto("http://localhost:3100")
+    page.wait_for_timeout(2500)
+    top = lambda: page.evaluate("Math.round(document.getElementById('experience').getBoundingClientRect().top)")
+    page.evaluate("document.getElementById('experience').scrollIntoView()")
+    page.wait_for_timeout(2000)
+    print("plain scrollIntoView:", top())
+    page.evaluate("window.scrollTo(0,0)"); page.wait_for_timeout(1000)
+    page.evaluate("document.documentElement.style.scrollBehavior='auto'; document.getElementById('experience').scrollIntoView()")
+    page.wait_for_timeout(500)
+    print("instant scrollIntoView:", top())
+    page.evaluate("window.scrollTo(0,0)"); page.wait_for_timeout(500)
+    page.evaluate("location.hash='#experience'")
+    page.wait_for_timeout(1500)
+    print("hash nav:", top())
+    ctx.close()
+    b.close()

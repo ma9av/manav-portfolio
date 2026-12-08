@@ -1,0 +1,71 @@
+/* Design tokens. Every other file pulls from here, so a change here changes the whole site.
+   Note: CSS variables can't be used inside @media queries, so the two breakpoints
+   (900px for the desktop layout, 1100px for the side-by-side hero) are written literally. */
+:root {
+  /* Palette */
+  --paper: #ECEAE4;
+  --paper-dark: #D9D5C9;
+  --ink: #111111;
+  --orange: #FF5A1F;
+  --orange-light: #FF8A5C;
+
+  /* Fonts (the --font-* variables are set by next/font in layout.tsx) */
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --font-mono: var(--font-space-mono), ui-monospace, monospace;
+
+  /* Type and spacing */
+  --fs-label: 0.8125rem;
+  --fs-title: clamp(3rem, 5vw, 4.5rem);
+  --space-x: clamp(20px, 4.5vw, 64px);
+
+  /* Paper-cut shadow: hard offset, no blur */
+  --shadow-offset: 6px;
+  --shadow-hard: var(--shadow-offset) var(--shadow-offset) 0 var(--ink);
+
+  /* Interaction timing (snappy). Entrance animations live in GSAP, not here. */
+  --ease-snappy: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-fast: 180ms;
+  --dur-base: 200ms;
+
+  /* Squiggle underline used by nav links */
+  --squiggle: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='6'%3E%3Cpath d='M0 3 q4 -4 8 0 t8 0' fill='none' stroke='%23111' stroke-width='1.5'/%3E%3C/svg%3E");
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, p, ul { margin: 0; }
+img, svg { display: block; max-width: 100%; }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+/* Reduced motion: keep content, drop movement. GSAP code should check this too (gsap.matchMedia). */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

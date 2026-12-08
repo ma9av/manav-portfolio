@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mobile menu</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&family=Space+Mono&display=swap">
+<style>
+body{margin:0}
+.m{font-family:'Space Mono',monospace;font-size:13px;color:#ECEAE4}
+.i{display:flex;align-items:baseline;gap:16px;padding:18px 0;border-bottom:1px solid #444}
+.i span:first-child{font-family:'Space Mono',monospace;font-size:13px;color:#FF5A1F;width:24px}
+.i span:last-child{font-family:'Fraunces',serif;font-weight:600;font-size:44px;color:#ECEAE4;line-height:1}
+</style>
+</helmet>
+<div style="background:#111;height:844px;box-sizing:border-box;padding:22px 20px;display:flex;flex-direction:column">
+<div style="display:flex;justify-content:space-between;align-items:center"><span class="m">Manav</span><span class="m" style="font-size:26px">×</span></div>
+<div style="margin-top:36px"><div class="i"><span>01</span><span>About</span></div><div class="i"><span>02</span><span>Experience</span></div><div class="i"><span>03</span><span>Projects</span></div><div class="i"><span>04</span><span>Stack</span></div><div class="i"><span>05</span><span>Contact</span></div></div>
+<div style="margin-top:auto"><a href="#" style="display:block;text-align:center;padding:18px;border-radius:999px;background:#FF5A1F;color:#111;text-decoration:none;font-family:'Space Mono',monospace;font-size:13px">Download resume</a>
+<div class="m" style="display:flex;justify-content:space-between;margin-top:20px"><span>GitHub</span><span>LinkedIn</span></div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

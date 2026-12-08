@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280">
+  <!-- Stand-in for the photo cutout. The real photo is framed in the same box: x 95 to 235, bottom aligned. -->
+  <circle cx="165" cy="118" r="38" fill="#8C897F"/>
+  <path d="M95 280 Q95 190 165 172 Q235 190 235 280 Z" fill="#8C897F"/>
+</svg>

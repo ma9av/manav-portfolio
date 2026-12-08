@@ -1,0 +1,76 @@
+.ticker {
+  position: relative;
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 16px var(--pad-x);
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  font-family: var(--font-label);
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+}
+
+.pause {
+  position: absolute;
+  top: 50%;
+  right: var(--pad-x);
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--tap);
+  min-height: var(--tap);
+  padding: 0 12px;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  background: var(--paper);
+  font-family: var(--font-label);
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.pause:active {
+  transform: translateY(-50%) scale(0.96);
+}
+
+@media (hover: hover) {
+  .pause:hover {
+    background: var(--paper-dark);
+  }
+}
+
+.track {
+  display: flex;
+  flex: none;
+  width: max-content;
+  will-change: transform;
+}
+
+.half {
+  display: flex;
+  flex: none;
+  white-space: pre;
+}
+
+.summary {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (min-width: 900px) {
+  .ticker {
+    display: flex;
+    align-items: center;
+    height: var(--ticker-h);
+    padding: 0 var(--pad-x);
+  }
+}

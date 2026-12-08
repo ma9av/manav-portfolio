@@ -1,0 +1,41 @@
+.brand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--tap);
+  height: var(--tap);
+  margin-left: -10px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.star {
+  width: var(--star-size);
+  height: var(--star-size);
+  fill: var(--orange);
+  stroke: var(--ink);
+  stroke-width: 1;
+  stroke-linejoin: round;
+  transform-origin: 50% 50%;
+  animation: brandSpin var(--star-spin) linear infinite;
+}
+
+.brand:focus-visible {
+  outline-offset: 4px;
+}
+
+.brand:active {
+  transform: scale(0.94);
+}
+
+@keyframes brandSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .star {
+    animation: none;
+  }
+}

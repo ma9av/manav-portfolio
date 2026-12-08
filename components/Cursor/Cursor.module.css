@@ -1,0 +1,42 @@
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  width: var(--cursor-size);
+  height: var(--cursor-size);
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform;
+}
+
+.cursor[data-visible="true"] {
+  opacity: 1;
+}
+
+/* Scale pivots on the tip so the hotspot never moves. */
+.arrow {
+  transform-origin: var(--cursor-hotspot) var(--cursor-hotspot);
+  transition: transform var(--cursor-duration) var(--ease);
+}
+
+.arrow[data-hover="true"] {
+  transform: scale(var(--cursor-hover-scale));
+}
+
+.arrow[data-pressed="true"] {
+  transform: scale(var(--cursor-press-scale));
+}
+
+.shape {
+  fill: var(--ink);
+  stroke: var(--paper);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+
+@media (hover: none), (pointer: coarse) {
+  .cursor {
+    display: none;
+  }
+}

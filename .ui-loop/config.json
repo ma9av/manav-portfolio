@@ -1,0 +1,37 @@
+{
+  "target": 8.0,
+  "max_iterations": 10,
+  "profile": "web",
+  "has_reference": false,
+  "waivers": {
+    "typography": "Board requires 13px Space Mono for nav/labels/meta; reading paragraphs are already 16px+",
+    "spacing_rhythm": "Hero empty band and continuous ticker height are user demands to fill the first viewport",
+    "color": "DESIGN_SPEC requires orange blob and light-orange triangle in hero art",
+    "distinctiveness": "User asked for About skills with proper UI chips; keep skill pills"
+  },
+  "plateau_delta": 0.3,
+  "plateau_window": 2,
+  "anchor_slack": 1.5,
+  "demands": [
+    "Plain paper page flip for projects",
+    "Experience hover underline, clickable rows",
+    "Experience detail pages with project-like UI",
+    "Experience transition: current page zooms out, next pops and snaps",
+    "Attach resume PDF wherever resume is linked",
+    "Extract concise resume facts only, do not overload",
+    "Stack: Next.js App Router, CSS Modules, GSAP, no Tailwind",
+    "Mobile first; breakpoints 900px and 1100px",
+    "Content and colors from config/site.config.ts",
+    "Use assets/manav.png as hero portrait",
+    "Hero portrait vertically centered and larger"
+  ],
+  "required_experts": [
+    "art_director",
+    "typographer",
+    "systems_designer",
+    "ux_lead",
+    "motion_designer",
+    "a11y_qa",
+    "skeptic"
+  ]
+}

@@ -1,0 +1,62 @@
+/* One row for Experience and for Projects.
+   Markup: <ul class=list><li class=row><span class=meta/><span class=role/><span class=meta/></li></ul> */
+.list {
+  list-style: none;
+  padding: 0;
+  border-top: 1px solid var(--ink);
+}
+
+.row {
+  display: grid;
+  gap: 6px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--ink);
+}
+
+.meta {
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+}
+
+.role {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+
+/* Add .project to rows that are clickable (Projects). Experience rows don't use it. */
+.project {
+  cursor: pointer;
+  border-radius: 10px;
+  padding-inline: 14px;
+  margin-inline: -14px;
+  transition:
+    transform var(--dur-base) var(--ease-snappy),
+    box-shadow var(--dur-base) var(--ease-snappy),
+    background var(--dur-base);
+}
+
+/* Hover only exists on devices that can hover, so it never sticks after a tap. */
+@media (hover: hover) {
+  .project:hover {
+    transform: translateX(8px);
+    background: var(--paper);
+    box-shadow: var(--shadow-hard), 0 0 0 1px var(--ink);
+  }
+}
+
+.project:active {
+  transform: none;
+  box-shadow: none;
+}
+
+@media (min-width: 900px) {
+  .row {
+    grid-template-columns: 200px 1fr 220px;
+    gap: 24px;
+    align-items: baseline;
+    padding-block: 24px;
+  }
+  .role { font-size: 2rem; }
+}

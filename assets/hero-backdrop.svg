@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280" fill="none">
+  <!-- Source of truth for the hero backdrop geometry. Build React components from this.
+       Each piece = a hard ink shadow (offset 6,6) + the colored top shape. No photo here. -->
+  <g id="piece-circle" data-origin="120 118">
+    <g class="shadow" transform="translate(6 6)" fill="#111111" stroke="#111111" stroke-width="2.5"><circle cx="120" cy="118" r="84"/></g>
+    <circle class="top" cx="120" cy="118" r="84" fill="#D9D5C9" stroke="#111111" stroke-width="2.5"/>
+  </g>
+  <g id="piece-blob" data-origin="210 170">
+    <g class="shadow" transform="translate(6 6)" fill="#111111" stroke="#111111" stroke-width="2.5" stroke-linejoin="round"><path d="M170 140 q40 -30 76 -4 q30 30 4 66 q-36 34 -74 8 q-24 -30 -6 -70Z"/></g>
+    <path class="top" d="M170 140 q40 -30 76 -4 q30 30 4 66 q-36 34 -74 8 q-24 -30 -6 -70Z" fill="#FF5A1F" stroke="#111111" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+  <g id="piece-triangle" data-origin="84 220">
+    <g class="shadow" transform="translate(6 6)" fill="#111111" stroke="#111111" stroke-width="2.5" stroke-linejoin="round"><polygon points="40,252 84,178 128,252"/></g>
+    <polygon class="top" points="40,252 84,178 128,252" fill="#FF8A5C" stroke="#111111" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+  <g id="piece-disc" data-origin="252 68">
+    <g class="shadow" transform="translate(6 6)" fill="#111111" stroke="#111111" stroke-width="2.5"><circle cx="252" cy="68" r="34"/></g>
+    <circle class="top" cx="252" cy="68" r="34" fill="#111111"/>
+    <g class="dots" fill="#ECEAE4">
+      <circle cx="238" cy="54" r="3.5"/><circle cx="252" cy="54" r="3.5"/><circle cx="266" cy="54" r="3.5"/>
+      <circle cx="238" cy="68" r="3.5"/><circle cx="252" cy="68" r="3.5"/><circle cx="266" cy="68" r="3.5"/>
+      <circle cx="238" cy="82" r="3.5"/><circle cx="252" cy="82" r="3.5"/><circle cx="266" cy="82" r="3.5"/>
+    </g>
+  </g>
+</svg>

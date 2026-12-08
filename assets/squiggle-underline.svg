@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="6">
+  <!-- One tile. Repeat horizontally (background repeat-x) and animate the element width for the nav underline. -->
+  <path d="M0 3 q4 -4 8 0 t8 0" fill="none" stroke="#111111" stroke-width="1.5"/>
+</svg>

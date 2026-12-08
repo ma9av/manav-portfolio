@@ -1,0 +1,56 @@
+.groups {
+  display: grid;
+  gap: 28px;
+}
+
+.heading {
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--ink);
+  font-family: var(--font-label);
+  font-weight: 400;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+}
+
+.list {
+  columns: 2;
+  margin-top: 12px;
+  font-size: 22px;
+  line-height: 1.6;
+}
+
+.chip {
+  break-inside: avoid;
+}
+
+/* Optional chip hover: orange fill, small lift and tilt. */
+@media (hover: hover) {
+  .chip {
+    width: fit-content;
+    border-radius: 10px;
+    transition:
+      background-color var(--dur) var(--ease),
+      transform var(--dur) var(--ease);
+  }
+
+  .chip:hover {
+    background: var(--orange);
+    /* transform: translateY(-2px) rotate(-3deg); */
+  }
+}
+
+@media (min-width: 900px) {
+  .groups {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+  }
+
+  .heading {
+    padding-bottom: 12px;
+  }
+
+  .list {
+    columns: 1;
+    font-size: 26px;
+  }
+}

@@ -1,0 +1,105 @@
+/* Tokens. Colors are overridden from config/site.config.ts on <html>; these are the same values as a fallback. */
+:root {
+  --paper: #eceae4;
+  --paper-dark: #d9d5c9;
+  --ink: #111111;
+  --gray: #8c897f;
+  --orange: #ff5a1f;
+  --green: #1F4D3A;
+  --orange-light: #ff8a5c;
+  --photo-gray: #8c897f;
+  --menu-rule: #444444;
+  --shadow-offset: 6px;
+
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --font-label: var(--font-space-mono), ui-monospace, monospace;
+
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur: 180ms;
+
+  /* 20px at 390px wide, 64px at 1440px wide, fluid between */
+  --pad-x: clamp(20px, calc(20px + (100vw - 390px) * 0.0419), 64px);
+  --page-max: 1440px;
+  --tap: 44px;
+
+  /* Fixed desktop heights of the nav and the ticker, so the hero can fill exactly the rest of the screen. */
+  --nav-h: 100px;
+  --ticker-h: 58px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 1.3;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+/* Set by the mobile menu while it is open, and by the book transition while it plays. */
+html[data-menu-open="true"],
+html[data-menu-open="true"] body,
+html[data-book-open="true"],
+html[data-book-open="true"] body {
+  overflow: hidden;
+}
+
+/* Set by the custom cursor only while it is mounted and visible. Text areas keep the native cursor. */
+html[data-custom-cursor="on"],
+html[data-custom-cursor="on"] * {
+  cursor: none !important;
+}

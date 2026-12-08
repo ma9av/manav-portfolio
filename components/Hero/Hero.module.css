@@ -1,0 +1,98 @@
+/* Stacked layout below 1100px. The art sits under the text, flush with the ticker. */
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 16px var(--pad-x) var(--art-bottom-mobile);
+}
+
+.name {
+  font-weight: 500;
+  font-size: clamp(3rem, 21vw, 150px);
+  line-height: 0.9;
+  letter-spacing: -3px;
+}
+
+.word {
+  display: block;
+}
+
+.tagline {
+  max-width: 560px;
+  margin-top: 20px;
+  font-size: 16px;
+  line-height: 1.3;
+}
+
+.art {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.scroll {
+  display: none;
+}
+
+/* Desktop sections apply, hero still stacked: art pushed right, no offset. */
+/* From 900px the hero plus the ticker fill the whole first screen. */
+@media (min-width: 900px) {
+  .hero {
+    min-height: calc(100vh - var(--nav-h) - var(--ticker-h));
+    min-height: calc(100svh - var(--nav-h) - var(--ticker-h));
+    padding-top: clamp(56px, 11vh, 128px);
+  }
+
+  .name {
+    letter-spacing: -5px;
+  }
+
+  .tagline {
+    margin-top: 32px;
+    margin-bottom: 32px;
+    font-size: 28px;
+  }
+
+  .art {
+    width: min(100%, 520px);
+    margin-top: auto;
+    margin-left: auto;
+  }
+}
+
+/* Side by side: the art floats at the right, bottom offset comes from config. */
+@media (min-width: 1100px) {
+  .hero {
+    padding-bottom: 56px;
+  }
+
+  .name {
+    font-size: clamp(6.5rem, 12vw, 180px);
+  }
+
+  /* Name on top, tagline anchored to the bottom of the screen. */
+  .tagline {
+    /* margin-top: auto; */
+    margin-bottom: 0;
+    /* padding-top: 32px; */
+  }
+
+  .art {
+    position: absolute;
+    right: 32px;
+    top: var(--art-desktop-top);
+    bottom: var(--art-desktop-bottom);
+    width: var(--art-width-desktop);
+    margin: 0;
+    transform: var(--art-desktop-translate);
+  }
+
+  .scroll {
+    position: absolute;
+    left: var(--pad-x);
+    bottom: 24px;
+    display: block;
+    font-family: var(--font-label);
+    font-size: 13px;
+    letter-spacing: 0.02em;
+  }
+}

@@ -1,0 +1,106 @@
+.contact {
+  padding: 40px var(--pad-x);
+  border-top: 1px solid var(--ink);
+}
+
+.number,
+.footer,
+.link {
+  font-family: var(--font-label);
+  font-size: 13px;
+  letter-spacing: 0.02em;
+}
+
+.number {
+  display: block;
+}
+
+.title {
+  margin: 16px 0 24px;
+  font-weight: 600;
+  font-size: 96px;
+  line-height: 0.9;
+  letter-spacing: -2px;
+}
+
+.line {
+  display: block;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 4px;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap);
+  color: inherit;
+  text-underline-offset: 4px;
+  transition: text-decoration-color var(--dur) var(--ease);
+}
+
+@media (hover: hover) {
+  .link:hover {
+    text-decoration-thickness: 2px;
+    text-decoration-color: var(--orange);
+  }
+}
+
+.link:active {
+  text-decoration-color: var(--orange);
+  text-decoration-thickness: 2px;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 56px;
+  padding-top: 16px;
+  border-top: 1px solid var(--ink);
+}
+
+@media (min-width: 900px) {
+  .contact {
+    padding-block: 64px 40px;
+  }
+
+  .title {
+    margin: 0;
+    /* line-height .9 clips the descender of "y" into the pills below, so reserve room for it */
+    padding-bottom: 0.14em;
+    font-size: clamp(8rem, 15.3vw, 220px);
+    letter-spacing: -4px;
+  }
+
+  .line {
+    display: inline;
+  }
+
+  .actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+    margin-top: 24px;
+  }
+
+  .links {
+    gap: 16px;
+    margin-top: 0;
+  }
+
+  .footer {
+    margin-top: 96px;
+    padding-top: 20px;
+  }
+}

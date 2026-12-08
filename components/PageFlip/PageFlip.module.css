@@ -1,0 +1,122 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  overscroll-behavior: contain;
+  touch-action: none;
+  pointer-events: none;
+}
+
+.under {
+  position: absolute;
+  inset: 0;
+  background: var(--paper);
+  opacity: 0;
+  overflow: hidden;
+}
+
+.destination {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  padding: var(--pad-x);
+  max-width: var(--page-max);
+  margin: 0 auto;
+}
+
+.destLabel,
+.destTag {
+  font-family: var(--font-label);
+  font-size: 13px;
+  letter-spacing: 0.02em;
+}
+
+.destName {
+  font-weight: 600;
+  font-size: clamp(52px, 10vw, 120px);
+  line-height: 1;
+}
+
+.cast {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 55%;
+  transform-origin: left center;
+  background: linear-gradient(90deg, rgb(0 0 0 / 0.42), rgb(0 0 0 / 0.1) 50%, transparent 80%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.dim {
+  position: absolute;
+  inset: 0;
+  background: rgb(0 0 0 / 0.18);
+  opacity: 0;
+}
+
+.stage {
+  position: absolute;
+  inset: 0;
+  perspective-origin: 0% 50%;
+}
+
+.sheet,
+.curl {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.sheet {
+  left: 0;
+  width: 100%;
+}
+
+/* Soft leading tip on the free edge; rotates a bit ahead of the sheet. */
+.curl {
+  right: 0;
+  width: 30%;
+  transform-origin: left center;
+}
+
+.front,
+.back,
+.curlFace {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+}
+
+.front {
+  background: var(--paper);
+  box-shadow:
+    inset 24px 0 36px -24px rgb(0 0 0 / 0.22),
+    2px 0 0 rgb(0 0 0 / 0.08),
+    12px 0 28px rgb(0 0 0 / 0.16);
+}
+
+.back {
+  background: color-mix(in srgb, var(--paper-dark) 55%, var(--ink));
+  transform: rotateY(180deg);
+}
+
+.curlFace {
+  background: linear-gradient(90deg, var(--paper) 0%, color-mix(in srgb, var(--paper) 82%, var(--ink)) 100%);
+  box-shadow:
+    inset 14px 0 22px -10px rgb(0 0 0 / 0.28),
+    6px 0 22px rgb(0 0 0 / 0.22);
+}
+
+.wash {
+  position: absolute;
+  inset: 0;
+  background: var(--paper);
+  opacity: 0;
+}

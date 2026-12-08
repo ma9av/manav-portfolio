@@ -1,0 +1,22 @@
+---
+description: Rules for the Manav portfolio build. Always follow DESIGN_SPEC.md.
+alwaysApply: true
+---
+
+# Portfolio project rules
+
+- Source of truth: the brief in the chat, plus `DESIGN_SPEC.md`, `config/site.config.ts` and the board files in `references/` if they exist in the project. If any of those files is missing, follow the chat brief and do not invent replacements for the files. If code and spec disagree, the spec wins. If the spec is unclear, ask instead of guessing.
+- Use one config file only: `config/site.config.ts`. If it exists, extend it; never create a second one.
+- Ignore any `starter/` or `prompts/` folders unless the chat tells you to use them.
+- Stack: Next.js App Router, TypeScript (strict), CSS Modules plus CSS variables from `app/globals.css`, GSAP with `@gsap/react` (`useGSAP`). No Tailwind, no three.js, no other UI or animation libraries. Ask before adding any dependency.
+- All visible copy, links, colors and motion numbers come from `config/site.config.ts`. Never hard-code content in JSX.
+- Mobile first. Breakpoints are 900px (desktop layout) and 1100px (hero side by side). Verify every change at 390px and 1440px.
+- Hover styles only inside `@media (hover: hover)`. Press (`:active`) and `:focus-visible` states always present. Tap targets at least 44px.
+- Interactions are snappy: 180 to 200ms, `cubic-bezier(.2,.8,.2,1)`, no overshoot. Entrances are bouncy (GSAP, from config).
+- Respect `prefers-reduced-motion`: no entrance or scroll animation, content visible immediately. Use `gsap.matchMedia()`.
+- Content must be visible without JavaScript. Animations start from visible content and animate in, never rely on CSS that hides content until JS runs.
+- Animation code lives in client components, cleans up on unmount (`useGSAP` scope), and is safe under React strict mode.
+- Only animate `transform` and `opacity`. No layout-shifting animation.
+- Keep components small and typed. Class names are camelCase in CSS Modules. No inline styles except values that come from config.
+- No em dashes in copy or comments. Plain, specific comments only where the code is not obvious.
+- After each task: list files changed, then list anything that deviates from the spec.

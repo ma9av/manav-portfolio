@@ -1,0 +1,38 @@
+.section {
+  display: grid;
+  gap: 32px;
+  padding: 40px var(--space-x);
+  border-top: 1px solid var(--ink);
+}
+
+.head {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+
+.number {
+  font-family: var(--font-mono);
+  font-size: var(--fs-label);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--fs-title);
+  line-height: 1;
+}
+
+/* Mobile: content stacks under the title; the "flip" sections right-align their title. */
+.flip .head { text-align: right; }
+
+@media (min-width: 900px) {
+  .section {
+    grid-template-columns: 320px 1fr;
+    gap: 48px;
+    padding-block: 64px;
+  }
+  /* Desktop: flip puts the title column on the right. */
+  .flip { grid-template-columns: 1fr 320px; }
+  .flip .head { order: 2; }
+}

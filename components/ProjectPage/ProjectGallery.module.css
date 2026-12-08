@@ -1,0 +1,124 @@
+/* Break out of the page padding so the strip can scroll edge to edge. */
+.gallery {
+  margin-inline: calc(var(--pad-x) * -1);
+  padding: 28px 0 8px;
+  border-top: 1px solid var(--ink);
+}
+
+.head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+  padding-inline: var(--pad-x);
+}
+
+.title {
+  font-weight: 600;
+  font-size: clamp(28px, 3.2vw, 40px);
+  line-height: 1.1;
+}
+
+.hint {
+  font-family: var(--font-label);
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  color: color-mix(in srgb, var(--ink) 55%, var(--paper));
+}
+
+.scroller {
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--pad-x);
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: var(--ink) transparent;
+}
+
+.scroller:focus-visible {
+  outline-offset: -4px;
+}
+
+.track {
+  display: flex;
+  gap: 16px;
+  width: max-content;
+  padding: 0 var(--pad-x) 20px;
+}
+
+.item {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+}
+
+.card {
+  position: relative;
+  display: block;
+  width: min(78vw, 420px);
+  aspect-ratio: 4 / 3;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--ink);
+  border-radius: 12px;
+  background: var(--paper-dark);
+}
+
+.image {
+  object-fit: cover;
+}
+
+.placeholder {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  font-family: var(--font-label);
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  text-align: center;
+  background:
+    repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 10px,
+      rgb(17 17 17 / 0.05) 10px,
+      rgb(17 17 17 / 0.05) 11px
+    );
+}
+
+.caption {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  left: 12px;
+  padding: 8px 10px;
+  border: 1px solid var(--ink);
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--paper) 92%, transparent);
+  font-family: var(--font-label);
+  font-size: 12px;
+  letter-spacing: 0.02em;
+}
+
+@media (min-width: 900px) {
+  .gallery {
+    padding: 40px 0 12px;
+  }
+
+  .head {
+    margin-bottom: 20px;
+  }
+
+  .track {
+    gap: 20px;
+    padding-bottom: 28px;
+  }
+
+  .card {
+    width: min(52vw, 560px);
+  }
+}
